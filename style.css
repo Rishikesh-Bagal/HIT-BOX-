@@ -1,0 +1,16 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Prevent scrolling */
+  background-color: #111; /* Dark theme */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  touch-action: none; /* Prevent pinch zoom on mobile */
+}
+
+canvas {
+  display: block;
+}
